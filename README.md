@@ -43,6 +43,10 @@ pin it to a reviewed immutable SHA through your dependency-update process, then
 review and deliberately update both pins for releases. The `v1` tag remains the
 supported major-version line for users who deliberately accept a moving tag.
 
+**v1.2.1 (flowharness 0.4.1)** keeps the files and the flags of v1.2.0, so a
+v1.2.0 baseline stays valid. It brings the `@` import parser fix (fewer false
+link warnings, and imports that v1.2.0 missed can now give findings).
+
 **v1.2.0 (flowharness 0.4.0) reads more files.** It also scans the files that
 `CLAUDE.md` imports with `@`, and the nested `CLAUDE.md`, `AGENTS.md`,
 `CLAUDE.local.md` and `.claude/rules/` files. A rule in one of them can now give
