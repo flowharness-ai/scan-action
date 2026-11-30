@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: flowharness-ai/scan-action@fac3d8f7f5b176ccc1deaa0d43de0937b042b464 # v1.1.0
+      - uses: flowharness-ai/scan-action@bb45671a3d5963e92585c46273a40fecdc8e0629 # v1.2.0
         with:
           directory: "."
           fail-on: "risk"
@@ -42,6 +42,12 @@ The Scan Action is pinned above to an immutable commit SHA. Treat the
 pin it to a reviewed immutable SHA through your dependency-update process, then
 review and deliberately update both pins for releases. The `v1` tag remains the
 supported major-version line for users who deliberately accept a moving tag.
+
+**v1.2.0 (flowharness 0.4.0) reads more files.** It also scans the files that
+`CLAUDE.md` imports with `@`, and the nested `CLAUDE.md`, `AGENTS.md`,
+`CLAUDE.local.md` and `.claude/rules/` files. A rule in one of them can now give
+a finding, and an import or a symlink in a committed file that leaves the
+repository gives `NEEDS_HUMAN` under `fail-on: risk`.
 
 ## Inputs
 
