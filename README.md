@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: flowharness-ai/scan-action@bb45671a3d5963e92585c46273a40fecdc8e0629 # v1.2.0
+      - uses: flowharness-ai/scan-action@83840e3859746afe1bc2a66257c475cb8b2c97db # v1.2.1
         with:
           directory: "."
           fail-on: "risk"
